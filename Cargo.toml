@@ -1,0 +1,17 @@
+[package]
+name = "twidth-probe"
+version = "0.1.0"
+edition = "2021"
+authors = ["itos10022009"]
+description = "Terminal width probe with safe word wrapping"
+license = "MIT"
+
+[lib]
+name = "twidth"
+path = "src/lib.rs"
+
+[[bin]]
+name = "twidth"
+path = "src/main.rs"
+
+[dependencies]
