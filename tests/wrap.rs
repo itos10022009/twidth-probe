@@ -43,3 +43,14 @@ fn parses_positive_values() {
 fn explicit_width_beats_fallback() {
     assert_eq!(resolve_width(Some(33), 80).unwrap(), 33);
 }
+
+#[test]
+fn wraps_empty_input() {
+    assert_eq!(wrap_text("", 20).unwrap(), Vec::<String>::new());
+}
+
+#[test]
+fn splits_then_joins_tail() {
+    let lines = wrap_line("abcdefg hi", 4).unwrap();
+    assert_eq!(lines, vec!["abcd", "efg", "hi"]);
+}
